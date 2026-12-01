@@ -5,17 +5,18 @@
 </head>
 <body>
 
-    <form action="/ljubezn" method="post">
-        ime 1:
-        <input type="text" name="ime1">
-        ime 2:
-        <input type="text" name="ime2">
+    <form action="/calc" method="post">
+        Ure:
+        <input type="text" name="ure">
+        Urna postavka:
+        <input type="text" name="urna_postavka">
         <br>
-        <button type="submit">Izračunaj ljubenzsko moč</button>
+        <button type="submit">izračunaj plačo</button>
     </form>
 
 
-    {{ime1}} + {{ime2}} = {{p}}
+    {{ure}} * {{urna_postavka}} = {{i}}
+
     
 </body>
 </html>
